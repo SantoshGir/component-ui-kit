@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Component UI Kit Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Vanilla JS UI Kit</p>
+        <h1>Reusable components, built like React pieces.</h1>
+        <p class="hero__copy">
+          Buttons, cards, modals, and toasts are created as standalone functions with props-driven behavior.
+        </p>
+      </header>
+
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Buttons</h2>
+          <p>Variants are passed as props to a single reusable button factory.</p>
+        </div>
+        <div id="button-demo" class="component-grid"></div>
+      </section>
+
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Cards</h2>
+          <p>Cards can be composed with custom content and action buttons.</p>
+        </div>
+        <div id="card-demo" class="component-grid"></div>
+      </section>
+
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Modal</h2>
+          <p>Open and close dialogs with a self-contained modal component.</p>
+        </div>
+        <div id="modal-demo" class="component-grid"></div>
+      </section>
+
+      <section class="demo-section">
+        <div class="section-heading">
+          <h2>Toast Notifications</h2>
+          <p>Toasts stack automatically and dismiss on their own.</p>
+        </div>
+        <div id="toast-demo" class="component-grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
